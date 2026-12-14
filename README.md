@@ -1,5 +1,7 @@
 # Travian Kingdoms Gift
 
+🌐 **Dil / Language:** **Türkçe** | [English](README.en.md)
+
 Açık kaynaklı **Travian Kingdoms** özel sunucu projesi. Masaüstü ve `<= 820px` mobil arayüz (1:1 APK uyumlu HUD, Kahraman ve Mağaza modalları), gerçek zamanlı WebSocket sohbet/bildirim sunucuları, çoklu dil destekli Admin Paneli ve tam çevrimdışı (yerel CDN/vendor) çalışma desteği içerir.
 
 ---
