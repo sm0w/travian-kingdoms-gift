@@ -1,0 +1,102 @@
+<?php
+include_once dirname(__DIR__) . '/engine/lang.php';
+?>
+<!DOCTYPE html><html lang="<?php echo htmlspecialchars($mellonLang); ?>">
+    <head>
+        <meta charset="utf-8">
+        <title>Mellon</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/min?g=core-styles" media="screen" rel="stylesheet" type="text/css">
+        <link href="/min?g=styles" media="screen" rel="stylesheet" type="text/css"><script type="text/javascript" src="/min?g=core-scripts"></script>
+        <script type="text/javascript" src="/min?g=scripts"></script>
+        <script type="text/javascript">
+            //<!--
+            $(function () {
+                if (!window.parent || !window.parent.bridge) {
+                    return;
+                }
+                var bridge = window.parent.bridge;
+
+                var body = $('body');
+                setTimeout(function () {
+                    bridge.resize(body.width(), body.height());
+                    setTimeout(function () {
+                        bridge.resize(body.width(), body.height());
+                    }, 400);
+                }, 30);
+
+            });
+            //-->
+        </script>
+        <script type="text/javascript">
+            //<!--
+            $(function () {
+                if (!window.parent || !window.parent.bridge) {
+                    return;
+                }
+                var bridge = window.parent.bridge;
+                bridge.setCookie("msid", "<?php echo $_SESSION['mellon_msid'];?>", {"expires": 14});
+            });
+            //-->
+        </script>
+        <script type="text/javascript">
+            //<!--
+
+            $(function () {
+                setTimeout(function () {
+                    if (!window.parent || !window.parent.bridge || !window.parent.bridge.redirect) {
+                        window.location.href = '<?php echo $redirect;?>';
+                    }
+                }, 3000);
+            });
+
+            //-->
+        </script>
+        <script type="text/javascript">
+            //<!--
+            $(function () {
+                if (!window.parent || !window.parent.bridge) {
+                    return;
+                }
+                var bridge = window.parent.bridge;
+                bridge.event("loaded");
+            });
+            //-->
+        </script>
+    </head>
+
+    <body class="mellon-dialog c-page-redirect ltr">
+        <div class="container">
+            <h1><?php echo htmlspecialchars($mt['redirecting_title']); ?></h1>
+
+            <p><?php echo htmlspecialchars($mt['redirecting_desc']); ?></p>
+
+            <a href="#" id="jumpButton" class="btn btn-lg btn-block btn-primary">
+                <?php echo htmlspecialchars($mt['click_to_continue']); ?>
+            </a>
+
+            <script type="text/javascript">
+                $(function () {
+                    var $btn = $('#jumpButton');
+
+                    $btn.on('click', function () {
+                        if (window.parent && window.parent.bridge && window.parent.bridge.redirect) {
+                            window.parent.bridge.redirect({url: '<?php echo $redirect;?>'});
+                            window.parent.bridge.close();
+                        } else {
+                            window.location.href = '<?php echo $redirect;?>';
+                        }
+                        return false;
+                    });
+
+                    setTimeout(function () {
+                        $btn.trigger('click');
+                    }, 500);
+                });
+            </script>
+        </div> <!-- /container -->
+
+        <!-- facebook layer -->
+        <div id="fb-root"></div>
+
+    </body>
+</html>

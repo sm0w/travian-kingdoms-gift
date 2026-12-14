@@ -1,0 +1,15 @@
+/nbproject/private/
+/admin/updater_config.json
+/admin/updater_history.json
+/admin/admin_access.json
+/lobby/uploads/
+/backups/
+*.log
+.DS_Store
+/game/s1/engine/cache_data/
+/travian5.zip
+/travian5.sql
+/travian5_dump*.sql*
+node_modules/
+/server/node_modules/
+/server_lobby/node_modules/

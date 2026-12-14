@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" width="120" height="110">
+  <defs>
+    <radialGradient id="glow6" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#FFE066" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D48806" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#7A3E00"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="48" fill="url(#glow6)"/>
+  <ellipse cx='40.5' cy='82' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='40.5' cy='80' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='61.5' cy='80' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='61.5' cy='78' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='76.5' cy='78' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='76.5' cy='76' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='43.5' cy='72' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='43.5' cy='70' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='58.5' cy='70' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='58.5' cy='68' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='79.5' cy='68' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='79.5' cy='66' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='40.5' cy='62' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='40.5' cy='60' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='61.5' cy='60' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='61.5' cy='58' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='76.5' cy='58' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='76.5' cy='56' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='43.5' cy='52' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='43.5' cy='50' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='58.5' cy='50' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='58.5' cy='48' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='79.5' cy='48' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='79.5' cy='46' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='40.5' cy='42' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='40.5' cy='40' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/><ellipse cx='61.5' cy='40' rx='16' ry='7' fill='url(#g6)' stroke='#7A4900' stroke-width='1.5'/><ellipse cx='61.5' cy='38' rx='13' ry='4.5' fill='#FFF3B0' opacity='0.45'/>
+  <path d='M42 32 L50 18 L60 28 L70 18 L78 32 Z' fill='#FFD700' stroke='#7A4900' stroke-width='2'/><circle cx='60' cy='23' r='2.5' fill='#E53E3E'/>
+  <path d='M94 26 L96 20 L98 26 L104 28 L98 30 L96 36 L94 30 L88 28 Z' fill='#FFF9DB'/><path d='M24 38 L25.5 33 L27 38 L32 39.5 L27 41 L25.5 46 L24 41 L19 39.5 Z' fill='#FFF9DB' opacity='0.8'/>
+</svg>

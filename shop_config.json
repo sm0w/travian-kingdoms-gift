@@ -1,0 +1,667 @@
+{
+    "currency": "TRY",
+    "currencyFormat": "x ₺",
+    "testMode": true,
+    "creditPackages": [
+        {
+            "productId": 1001,
+            "productKey": "gold_1",
+            "name": "Başlangıç Paketi",
+            "name_i18n": [],
+            "gold": 100,
+            "originalGold": 0,
+            "price": "49.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "goldSavingsPercent": 0,
+            "tags": [],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_1.png",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true
+        },
+        {
+            "productId": 1002,
+            "productKey": "gold_2",
+            "name": "Gelişmiş Paket",
+            "name_i18n": [],
+            "gold": 250,
+            "originalGold": 0,
+            "price": "99.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "goldSavingsPercent": 10,
+            "tags": [],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_2.png",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true
+        },
+        {
+            "productId": 1003,
+            "productKey": "gold_3",
+            "name": "Bronz Hazine",
+            "name_i18n": [],
+            "gold": 600,
+            "originalGold": 500,
+            "price": "199.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "goldSavingsPercent": 20,
+            "tags": [
+                "topSeller"
+            ],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_3.png",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true
+        },
+        {
+            "productId": 1004,
+            "productKey": "gold_4",
+            "name": "Gümüş Sandık",
+            "name_i18n": [],
+            "gold": 1600,
+            "originalGold": 1250,
+            "price": "449.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "goldSavingsPercent": 28,
+            "tags": [],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_4.png",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true
+        },
+        {
+            "productId": 1005,
+            "productKey": "gold_5",
+            "name": "Altın Kasa",
+            "name_i18n": [],
+            "gold": 3200,
+            "originalGold": 2500,
+            "price": "799.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "goldSavingsPercent": 35,
+            "tags": [
+                "bestValue"
+            ],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_5.png",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true
+        },
+        {
+            "productId": 1006,
+            "productKey": "gold_6",
+            "name": "Kraliyet Hazinesi",
+            "name_i18n": [],
+            "gold": 6500,
+            "originalGold": 5000,
+            "price": "1499.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "goldSavingsPercent": 45,
+            "tags": [
+                "bestValue"
+            ],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_6.png",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true
+        }
+    ],
+    "providers": [
+        {
+            "code": "creditcard",
+            "name": "Kredi Kartı / Banka Kartı",
+            "icon": "http://cdn.localtest.me/0.120.30/layout/images/payment/creditcard.svg",
+            "status": "online",
+            "transactionDuration": "Anında",
+            "active": true,
+            "name_i18n": {
+                "tr": "Kredi Kartı / Banka Kartı",
+                "en": "Credit / Debit Card",
+                "de": "Kredit- / Debitkarte",
+                "th": "บัตรเครดิต / เดบิต"
+            },
+            "transactionDuration_i18n": {
+                "tr": "Anında",
+                "en": "Instant",
+                "de": "Sofort",
+                "th": "ทันที"
+            }
+        },
+        {
+            "code": "papara",
+            "name": "Papara ile Öde",
+            "icon": "http://cdn.localtest.me/0.120.30/layout/images/payment/papara.svg",
+            "status": "online",
+            "transactionDuration": "Anında",
+            "active": true,
+            "name_i18n": {
+                "tr": "Papara ile Öde",
+                "en": "Pay with Papara",
+                "de": "Mit Papara zahlen",
+                "th": "ชำระด้วย Papara"
+            },
+            "transactionDuration_i18n": {
+                "tr": "Anında",
+                "en": "Instant",
+                "de": "Sofort",
+                "th": "ทันที"
+            }
+        },
+        {
+            "code": "banktransfer",
+            "name": "Banka Havalesi / EFT / FAST",
+            "icon": "http://cdn.localtest.me/0.120.30/layout/images/payment/banktransfer.svg",
+            "status": "online",
+            "transactionDuration": "5-15 Dakika",
+            "active": true,
+            "name_i18n": {
+                "tr": "Banka Havalesi / EFT / FAST",
+                "en": "Bank Transfer / Wire",
+                "de": "Banküberweisung",
+                "th": "โอนเงินผ่านธนาคาร"
+            },
+            "transactionDuration_i18n": {
+                "tr": "5-15 Dakika",
+                "en": "5-15 Minutes",
+                "de": "5-15 Minuten",
+                "th": "5-15 นาที"
+            }
+        },
+        {
+            "code": "mobile",
+            "name": "Mobil Ödeme",
+            "icon": "http://cdn.localtest.me/0.120.30/layout/images/payment/mobile.svg",
+            "status": "online",
+            "transactionDuration": "Anında",
+            "active": true,
+            "name_i18n": {
+                "tr": "Mobil Ödeme",
+                "en": "Mobile Payment",
+                "de": "Handy-Zahlung",
+                "th": "ชำระผ่านมือถือ"
+            },
+            "transactionDuration_i18n": {
+                "tr": "Anında",
+                "en": "Instant",
+                "de": "Sofort",
+                "th": "ทันที"
+            }
+        },
+        {
+            "code": "crypto",
+            "name": "Kripto Para (USDT / BTC)",
+            "icon": "http://cdn.localtest.me/0.120.30/layout/images/payment/crypto.svg",
+            "status": "online",
+            "transactionDuration": "2-10 Dakika",
+            "active": true,
+            "name_i18n": {
+                "tr": "Kripto Para (USDT / BTC)",
+                "en": "Crypto (USDT / BTC)",
+                "de": "Krypto (USDT / BTC)",
+                "th": "คริปโต (USDT / BTC)"
+            },
+            "transactionDuration_i18n": {
+                "tr": "2-10 Dakika",
+                "en": "2-10 Minutes",
+                "de": "2-10 Minuten",
+                "th": "2-10 นาที"
+            }
+        }
+    ],
+    "boosts": [
+        {
+            "name": "plusAccount",
+            "nameLoca": "Travian Plus",
+            "price": 50,
+            "durationDays": 7,
+            "priceDiscount": 0,
+            "bookableWholeGameRound": false,
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_STORAGE_PLUS",
+                    "value": 20,
+                    "amount": 1
+                },
+                {
+                    "key": "TK_I_MERCH_REPET",
+                    "value": 2,
+                    "amount": 2
+                },
+                {
+                    "key": "TK_I_TRADE_ROUTE_PLUS",
+                    "value": 1,
+                    "amount": 1
+                },
+                {
+                    "key": "TK_I_FARMLIST_PLUS",
+                    "value": 100,
+                    "amount": 1
+                },
+                {
+                    "key": "TK_I_RESEARCH_PLUS",
+                    "value": 1,
+                    "amount": 1
+                },
+                {
+                    "key": "TK_I_CELEBRATION_PLUS",
+                    "value": 1,
+                    "amount": 1
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Travian Plus",
+                "en": "Travian Plus",
+                "de": "Travian Plus",
+                "th": "Travian Plus"
+            }
+        },
+        {
+            "name": "productionBonus",
+            "nameLoca": "Hammadde Katkısı (+25%)",
+            "price": 25,
+            "durationDays": 7,
+            "priceDiscount": 0,
+            "bookableWholeGameRound": false,
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_WOOD_BONUS",
+                    "value": 25,
+                    "amount": 1
+                },
+                {
+                    "key": "TK_I_CLAY_BONUS",
+                    "value": 25,
+                    "amount": 1
+                },
+                {
+                    "key": "TK_I_IRON_BONUS",
+                    "value": 25,
+                    "amount": 1
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Hammadde Katkısı (+25%)",
+                "en": "Resource Bonus (+25%)",
+                "de": "Rohstoff-Bonus (+25%)",
+                "th": "โบนัสทรัพยากร (+25%)"
+            }
+        },
+        {
+            "name": "cropProductionBonus",
+            "nameLoca": "Tahıl Katkısı (+25%)",
+            "price": 25,
+            "durationDays": 7,
+            "priceDiscount": 0,
+            "bookableWholeGameRound": false,
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_CROP_BONUS",
+                    "value": 25,
+                    "amount": 1
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Tahıl Katkısı (+25%)",
+                "en": "Crop Bonus (+25%)",
+                "de": "Getreide-Bonus (+25%)",
+                "th": "โบนัสธัญพืช (+25%)"
+            }
+        },
+        {
+            "name": "fealtyProductionBonus",
+            "nameLoca": "Sadakat Güçlendirmesi (+25%)",
+            "price": 30,
+            "durationDays": 7,
+            "priceDiscount": 0,
+            "bookableWholeGameRound": false,
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_FEALTY_PRODUCTION_BONUS",
+                    "value": 25,
+                    "amount": 1
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Sadakat Güçlendirmesi (+25%)",
+                "en": "Fealty Boost (+25%)",
+                "de": "Treue-Boost (+25%)",
+                "th": "โบนัสความภักดี (+25%)"
+            }
+        }
+    ],
+    "deals": [
+        {
+            "productKey": "deal_starter",
+            "name": "deal_starter",
+            "nameLoca": "Başlangıç Teklifi",
+            "price": 45,
+            "priceCurrency": "Gold",
+            "currencyFormat": "x ₺",
+            "priceDiscount": 30,
+            "limitation": 3,
+            "tags": [
+                "topSeller"
+            ],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/deal_starter.svg",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_SILVER",
+                    "amount": 2500
+                },
+                {
+                    "heroItemType": 138,
+                    "amount": 5
+                },
+                {
+                    "heroItemType": 112,
+                    "amount": 15
+                },
+                {
+                    "key": "TK_I_CARD_ROLLS",
+                    "amount": 3
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Başlangıç Teklifi",
+                "en": "Starter Offer",
+                "de": "Starter-Angebot",
+                "th": "ข้อเสนอเริ่มต้น"
+            }
+        },
+        {
+            "productKey": "deal_war",
+            "name": "deal_war",
+            "nameLoca": "Savaş Lordu Paketi",
+            "price": 95,
+            "priceCurrency": "Gold",
+            "currencyFormat": "x ₺",
+            "priceDiscount": 35,
+            "limitation": 5,
+            "tags": [
+                "bestValue"
+            ],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/deal_war.svg",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_SILVER",
+                    "amount": 6000
+                },
+                {
+                    "heroItemType": 117,
+                    "amount": 30
+                },
+                {
+                    "heroItemType": 119,
+                    "amount": 20
+                },
+                {
+                    "heroItemType": 139,
+                    "amount": 5
+                },
+                {
+                    "heroItemType": 132,
+                    "amount": 2
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Savaş Lordu Paketi",
+                "en": "Warlord Bundle",
+                "de": "Kriegsherr-Paket",
+                "th": "แพ็คเกจขุนศึก"
+            }
+        },
+        {
+            "productKey": "deal_hero",
+            "name": "deal_hero",
+            "nameLoca": "Kahraman Gelişim Paketi",
+            "price": 120,
+            "priceCurrency": "Gold",
+            "currencyFormat": "x ₺",
+            "priceDiscount": 40,
+            "limitation": 5,
+            "tags": [],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/deal_hero.svg",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true,
+            "items": [
+                {
+                    "heroItemType": 115,
+                    "amount": 1
+                },
+                {
+                    "heroItemType": 114,
+                    "amount": 2
+                },
+                {
+                    "heroItemType": 112,
+                    "amount": 30
+                },
+                {
+                    "heroItemType": 136,
+                    "amount": 5
+                },
+                {
+                    "key": "TK_I_CARD_ROLLS",
+                    "amount": 5
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Kahraman Gelişim Paketi",
+                "en": "Hero Mastery Bundle",
+                "de": "Helden-Paket",
+                "th": "แพ็คเกจฮีโร่"
+            }
+        },
+        {
+            "productKey": "deal_royal",
+            "name": "deal_royal",
+            "nameLoca": "Kraliyet Mega Paketi",
+            "price": "249.99",
+            "priceCurrency": "TRY",
+            "currencyFormat": "x ₺",
+            "priceDiscount": 50,
+            "limitation": 3,
+            "tags": [
+                "bestValue"
+            ],
+            "iconUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/deal_royal.svg",
+            "bgUrl": "http://cdn.localtest.me/0.120.30/layout/images/payment/package_bg.svg",
+            "active": true,
+            "items": [
+                {
+                    "key": "TK_I_GOLD",
+                    "amount": 1000
+                },
+                {
+                    "key": "TK_I_SILVER",
+                    "amount": 15000
+                },
+                {
+                    "heroItemType": 132,
+                    "amount": 3
+                },
+                {
+                    "heroItemType": 135,
+                    "amount": 3
+                },
+                {
+                    "heroItemType": 138,
+                    "amount": 10
+                },
+                {
+                    "key": "TK_I_CARD_ROLLS",
+                    "amount": 10
+                }
+            ],
+            "nameLoca_i18n": {
+                "tr": "Kraliyet Mega Paketi",
+                "en": "Royal Mega Bundle",
+                "de": "Königliches Mega-Paket",
+                "th": "แพ็คเกจเมก้าหลวง"
+            }
+        }
+    ],
+    "vipOffers": [
+        {
+            "id": "vip_free_silver",
+            "name": "silver",
+            "label": "Ücretsiz Gümüş Hediyesi",
+            "featured": true,
+            "currency": "free",
+            "price": 0,
+            "limitation": 1,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_silver_large_illu",
+            "rewardType": "silver",
+            "heroItemType": 0,
+            "amount": 1500,
+            "active": true
+        },
+        {
+            "id": "vip_silver_pack",
+            "name": "silver",
+            "label": "5.000 Gümüş Paketi",
+            "featured": false,
+            "currency": "gold",
+            "price": 20,
+            "limitation": 10,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_silver_large_illu",
+            "rewardType": "silver",
+            "heroItemType": 0,
+            "amount": 5000,
+            "active": true
+        },
+        {
+            "id": "vip_finish_now",
+            "name": "finishImmediately",
+            "label": "5x Hemen Bitir",
+            "featured": true,
+            "currency": "gold",
+            "price": 15,
+            "limitation": 10,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item138_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 138,
+            "amount": 5,
+            "active": true
+        },
+        {
+            "id": "vip_npc_trader",
+            "name": "npcTrader",
+            "label": "5x NPC Tüccar",
+            "featured": false,
+            "currency": "gold",
+            "price": 15,
+            "limitation": 10,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item139_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 139,
+            "amount": 5,
+            "active": true
+        },
+        {
+            "id": "vip_ointment",
+            "name": "ointment",
+            "label": "25x Şifa Merhemi",
+            "featured": false,
+            "currency": "silver",
+            "price": 1200,
+            "limitation": 10,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item112_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 112,
+            "amount": 25,
+            "active": true
+        },
+        {
+            "id": "vip_cage",
+            "name": "cage",
+            "label": "15x Kafes",
+            "featured": false,
+            "currency": "silver",
+            "price": 1500,
+            "limitation": 10,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item119_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 119,
+            "amount": 15,
+            "active": true
+        },
+        {
+            "id": "vip_bandage",
+            "name": "small_bandage",
+            "label": "30x Küçük Sargı",
+            "featured": false,
+            "currency": "silver",
+            "price": 1000,
+            "limitation": 10,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item117_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 117,
+            "amount": 30,
+            "active": true
+        },
+        {
+            "id": "vip_book",
+            "name": "book",
+            "label": "1x Bilgelik Kitabı",
+            "featured": false,
+            "currency": "gold",
+            "price": 25,
+            "limitation": 5,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item115_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 115,
+            "amount": 1,
+            "active": true
+        },
+        {
+            "id": "vip_bucket",
+            "name": "water_bucket",
+            "label": "2x Su Kovası",
+            "featured": false,
+            "currency": "gold",
+            "price": 20,
+            "limitation": 5,
+            "minPrestigeLvl": 0,
+            "minPrestige": 0,
+            "icon": "shop_feature_item114_large_illu",
+            "rewardType": "heroItem",
+            "heroItemType": 114,
+            "amount": 2,
+            "active": true
+        }
+    ],
+    "vouchers": [
+        {
+            "code": "HOSGELDIN",
+            "gold": 100,
+            "silver": 2000,
+            "maxUses": 100,
+            "active": true
+        }
+    ]
+}

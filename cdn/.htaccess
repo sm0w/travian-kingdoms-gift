@@ -1,0 +1,31 @@
+Header always set Access-Control-Allow-Origin "*"
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(png|jpg|jpeg|gif|webp|svg|ico|woff|woff2|ttf|eot|otf|mp3|ogg|oga)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(js|css)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+
+RewriteEngine On
+
+# Fallback for missing audio files (serves silent MP3 to prevent looping ding sound & WebAudio decode errors)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} \.(ogg|oga|mp3)$ [NC]
+RewriteRule ^(.*)$ /0.66/audio/silence.mp3 [L]
+
+# Fallback for missing quest illustration images only
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} /illustration/quest/ [NC]
+RewriteRule ^(.*)$ /0.66/layout/images/illustration/quest/quest_adventure_illustration.png [L]
+
+# Fallback for missing hero avatar images or other PNGs (returns transparent 1x1 PNG to prevent breaking UI layouts)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} \.png$ [NC]
+RewriteRule ^(.*)$ /empty.png [L]

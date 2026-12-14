@@ -1,0 +1,114 @@
+{
+    "site_title": "Sancak Savaşları",
+    "site_description": "Sancağını kur savaşa katıl",
+    "site_keywords": "travian, kingdoms, strategy, free, browser, online, game, browsergame, ancient, mmo, massively multiplayer, f2p, play, team based",
+    "favicon": "/favicon.ico",
+    "homepage_logo": "",
+    "lobby_logo": "",
+    "game_logo": "http://cdn.localtest.me/custom/loading_logo_1795210766.png",
+    "loading_logo": "http://cdn.localtest.me/custom/loading_logo_1795210766.png",
+    "loading_bg": "",
+    "loading_bg_color": "#162436",
+    "loading_highlight": "1",
+    "hero_caption": "BROWSER GAME",
+    "hero_title": "Sancak Savaşları",
+    "hero_subtitle": "Büyük krallığını kur, ordunu yönet ve dünyaya hükmet!",
+    "help_center_url": "",
+    "forum_url": "",
+    "wiki_url": "http://wiki.kingdoms.com/",
+    "social_blog": "http://blog.kingdoms.com/",
+    "social_facebook": "https://www.facebook.com/TravianKingdoms",
+    "social_youtube": "https://www.youtube.com/channel/UCxG9JXDenoqVlR442cuwg4Q",
+    "social_twitter": "https://twitter.com/TravianKingdoms",
+    "social_discord": "",
+    "social_instagram": "https://www.instagram.com/travian_kingdoms",
+    "also_title": "Also from Travian",
+    "also_items": [
+        {
+            "id": "legends",
+            "name": "Travian: Legends",
+            "url": "http://games.traviangames.com/112861000091100/1",
+            "icon": "tkIcon-travianLegends"
+        },
+        {
+            "id": "railnation",
+            "name": "Rail Nation",
+            "url": "http://games.traviangames.com/112861000091100/22",
+            "icon": "tkIcon-railNation"
+        },
+        {
+            "id": "goalunited",
+            "name": "goalunited PRO",
+            "url": "http://games.traviangames.com/112861000091100/34",
+            "icon": "tkIcon-goalUnitedPro"
+        },
+        {
+            "id": "miramagia",
+            "name": "Miramagia",
+            "url": "http://games.traviangames.com/112861000091100/14",
+            "icon": "tkIcon-miramagia"
+        }
+    ],
+    "legal_pages": {
+        "imprint": {
+            "title": "Imprint (Künye)",
+            "mode": "custom",
+            "url": "http://www.kingdoms.com/imprint.php?lang=com",
+            "content": "<h2>Travian Games GmbH</h2>\r\n<p><strong>Adres:</strong> Wilhelm-Wagenfeld-Straße 22, 80807 München, Germany</p>\r\n<p><strong>Yönetici:</strong> Viktor Pulz<br><strong>Ticaret Sicili:</strong> Amtsgericht München, HRB 173511<br><strong>KDV No:</strong> DE 246258080</p>\r\n<p><strong>İletişim:</strong> admin@localtest.me | support@kingdoms.localtest.me</p>\r\n<p>Travian Kingdoms telif hakları Travian Games GmbH'ye aittir.</p>"
+        },
+        "rules": {
+            "title": "Game rules (Oyun Kuralları)",
+            "mode": "custom",
+            "url": "http://www.kingdoms.com/rules.php?lang=com",
+            "content": "<h2>Travian Kingdoms Oyun Kuralları</h2>\r\n<h3>§ 1 Genel Kurallar</h3>\r\n<p>Her oyuncu her oyun dünyasında yalnızca tek bir hesap açabilir ve yönetebilir.</p>\r\n<h3>§ 2 Temsilcilik (Sitter) ve Ortak Hesap</h3>\r\n<p>Temsilcilik yalnızca oyun içi ayarlar vasıtasıyla atanmalıdır. Şifrelerin diğer oyuncularla paylaşılması kesinlikle yasaktır.</p>\r\n<h3>§ 3 Otomasyon ve Bot Kullanımı</h3>\r\n<p>Otomatik script, bot veya oyundaki eylemleri otomatikleştiren herhangi bir yazılımın kullanımı kesinlikle yasaktır ve kalıcı ban sebebidir.</p>\r\n<h3>§ 4 Fair-Play ve Davranış İlkeleri</h3>\r\n<p>Oyun içi mesajlarda hakaret, küfür, tehdit ve nefret söylemi yasaktır. Destek ekibine yanıltıcı bildirimlerde bulunulamaz.</p>"
+        },
+        "terms": {
+            "title": "Terms and Conditions (Kullanım Şartları)",
+            "mode": "custom",
+            "url": "http://agb.traviangames.com/terms-en.pdf",
+            "content": "<h2>Travian Kingdoms Genel Kullanım Şartları</h2>\r\n<p>Travian Kingdoms platformuna kaydolarak ve sunucularımızda oyun oynayarak bu şartları kabul etmiş sayılırsınız.</p>\r\n<p><strong>1. Hizmet Kapsamı:</strong> Oyun, kullanıcılara eğlence amacıyla sunulan çevrim içi çok oyunculu bir strateji oyunudur.</p>\r\n<p><strong>2. Hesap Güvenliği:</strong> Kullanıcı adı ve şifrenin güvenliğinden tamamen kullanıcı sorumludur.</p>\r\n<p><strong>3. Altın ve Sanal Öğeler:</strong> Oyun içinde satın alınan veya kazanılan altın ve sanal öğeler gerçek para karşılığı devredilemez.</p>"
+        },
+        "privacy": {
+            "title": "Privacy Policy (Gizlilik Politikası)",
+            "mode": "custom",
+            "url": "http://agb.traviangames.com/privacy-en.pdf",
+            "content": "<h2>Travian Kingdoms Gizlilik Politikası</h2>\r\n<p>Kişisel verilerinizin korunması bizim için son derece önemlidir.</p>\r\n<p><strong>Toplanan Bilgiler:</strong> Kayıt sırasında belirtilen e-posta adresi, kullanıcı adı ve bağlantı IP adresleri güvenli bir şekilde saklanır.</p>\r\n<p><strong>Kullanım Amacı:</strong> Bilgiler yalnızca hesap doğrulama, oyun güvenliği ve destek taleplerini yanıtlama amacıyla kullanılır.</p>\r\n<p><strong>Çerezler (Cookies):</strong> Oturumunuzun açık kalmasını sağlamak ve dil tercihlerinizi hatırlamak için zorunlu teknik çerezler kullanılmaktadır.</p>"
+        }
+    },
+    "account_terms_enabled": 0,
+    "account_terms_title": "Kullanım Koşulları",
+    "account_terms_content": "Oyun kurallarını ve kullanım şartlarını kabul ederek devam edebilirsiniz.",
+    "account_terms_cancel_text": "İPTAL ET",
+    "account_terms_accept_text": "KABUL ET",
+    "register_terms_title": "Genel Şartlar",
+    "register_terms_content": "Genel kullanım şartları metnini Admin Paneli üzerinden düzenleyebilirsiniz.",
+    "register_privacy_title": "Gizlilik",
+    "register_privacy_content": "Gizlilik politikası metnini Admin Paneli üzerinden düzenleyebilirsiniz.",
+    "social_oauth": {
+        "google": {
+            "enabled": 0,
+            "client_id": "",
+            "client_secret": ""
+        },
+        "facebook": {
+            "enabled": 0,
+            "client_id": "",
+            "client_secret": ""
+        },
+        "instagram": {
+            "enabled": 0,
+            "client_id": "",
+            "client_secret": ""
+        },
+        "github": {
+            "enabled": 0,
+            "client_id": "",
+            "client_secret": ""
+        },
+        "apple": {
+            "enabled": 0,
+            "client_id": "",
+            "client_secret": ""
+        }
+    }
+}

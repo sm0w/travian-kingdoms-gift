@@ -1,0 +1,30 @@
+{
+    "default_language": "tr",
+    "languages": {
+        "tr": {
+            "name": "Türkçe",
+            "main_file": "tr.js",
+            "quests_file": "tr_quests_version2.js",
+            "enabled": true
+        },
+        "en": {
+            "name": "English",
+            "main_file": "en.js",
+            "quests_file": "en_quests_version2.js",
+            "enabled": true
+        },
+        "th": {
+            "name": "ภาษาไทย",
+            "main_file": "th.js",
+            "quests_file": "th_quests_version2.js",
+            "enabled": true
+        },
+        "de": {
+            "name": "Deutsch",
+            "main_file": "de.js",
+            "quests_file": "de_quests_version2.js",
+            "enabled": true,
+            "updated_at": "2026-11-21 05:47:27"
+        }
+    }
+}

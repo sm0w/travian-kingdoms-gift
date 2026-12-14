@@ -1,0 +1,7 @@
+.navbar-fixed-top {
+  height: 40px; }
+  .navbar-fixed-top .navbar-inner {
+    height: 40px; }
+
+.villageView #smallVillageView {
+  display: none; }

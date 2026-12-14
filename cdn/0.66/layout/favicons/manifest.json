@@ -1,0 +1,6 @@
+{
+  "name": "Travian Kingdoms",
+  "short_name": "Travian",
+  "start_url": "/",
+  "display": "standalone"
+}
